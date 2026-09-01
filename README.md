@@ -1,9 +1,9 @@
-# 안녕하세요, 데이터로 비즈니스 가치를 창출하는 Utkarsha 하영입니다!
+# 안녕하세요, 데이터로 비즈니스 가치를 이룰 수 있게 만드는 Utkarsha 하영입니다!
 
 ### 👨‍💻 About Me
-- **Systems Engineering & Mathematics (Finance concentration)** (University of Virginia) 복수전공 기반의 수리적 분석 역량 보유.
+- **Global Top University Academic Background:** University of Virginia 시스템 공학 & 금융 수학 복수전공, 경제학 부전공 기반의 수리적 분석 역량 보유. 최우등 졸업(Graduated with High Distinction). Rodman Scholar (UVA 전체 공학 전공자 상위 5% 학생에게 주어지는 장학 프로그램). 전 학기 Dean's List 선정.
 - **Global IT Business Experience:** MicroStrategy(미국 본사)에서 데이터 분석 기반 마케팅 전략 및 콘텐츠 재설계 수행.
-- **Data Science Focus:** 데이터 사이언스(BigQuery SQL, Python)와 시각화(Folium, Matplotlib, Seaborn)부터 머신러닝/딥러닝 모델링(XGBoost, PyTorch), LLM/VLM API(Gemini)과 실시간 앱(Streamlit)까지 엔드투엔드 파이프라인 구축 가능.
+- **Data Science Focus:** 데이터 사이언스(BigQuery SQL, Python)와 시각화(Tableau, Folium, Matplotlib, Seaborn)부터 머신러닝/딥러닝 모델링(Scikit-Learn, XGBoost, PyTorch), LLM/VLM API(Google Gemini API, OpenAI API)과 실시간 앱(Streamlit)까지 엔드투엔드 파이프라인 구축 가능.
 - **Language:** English (Native), Korean (TOPIK II 6급 2026.05 취득).
 
 ---
@@ -13,7 +13,7 @@
 - **Feature Engineering:** ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white) (BigQuery) ![Microsoft SQL Server](https://custom-icon-badges.demolab.com/badge/Microsoft%20SQL%20Server-CC2927?logo=mssqlserver-white&logoColor=white)
 - **ML & DL Modeling:** ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-black?style=flat-square)
 - **Data Science:** ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?logo=googlecolab&logoColor=fff) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff) ![CUDA](https://img.shields.io/badge/CUDA-76B900?logo=nvidia&logoColor=fff) ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?logo=anaconda&logoColor=fff) ![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=fff) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=fff)
-- **LLM/VLM API:** ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-886FBF?logo=googlegemini&logoColor=fff)
+- **LLM/VLM API:** ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-886FBF?logo=googlegemini&logoColor=fff) ![OpenAI](https://img.shields.io/badge/LLM-OpenAI-lightgrey?logo=googlegemini&logoColor=fff)
 - **Visualization:** ![Tableau](https://custom-icon-badges.demolab.com/badge/Tableau-0176D3?logo=tableau&logoColor=fff) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=Streamlit&logoColor=white) ![Folium](https://img.shields.io/badge/Folium-77B829?style=flat-square&logo=leaflet&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4EAEAA?logo=python&logoColor=fff)
 
 ---
